@@ -1,0 +1,89 @@
+// =============================================
+// COMPONENTS / COURSE-CARD
+// Bloque BEM: .course-card
+// Componente central del entregable: tarjeta de curso.
+// Estructura Bloque > Elemento, con un Modificador de estado.
+// =============================================
+
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+@use 'sass:color';
+
+.course-card {
+  background-color: $color-white;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+  transition: $transition-base;
+  @include flex(column);
+
+  &:hover {
+    box-shadow: $shadow-card-hover;
+    transform: translateY(-4px);
+  }
+
+  // Modificador: destaca un curso sobre el resto de la grilla
+  &--featured {
+    border: 2px solid $color-primary;
+  }
+}
+
+.course-card__image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.course-card__body {
+  padding: $spacing-lg;
+  @include flex(column, flex-start, stretch, $spacing-sm);
+  flex: 1;
+}
+
+.course-card__tag {
+  align-self: flex-start;
+  background-color: rgba($color-secondary, 0.12);
+  color: $color-secondary;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: 999px;
+
+  // Modificador: variante de color para tag de nivel avanzado
+  &--advanced {
+    background-color: rgba($color-warning, 0.14);
+    color: color.adjust($color-warning, $lightness: -10%);
+  }
+}
+
+.course-card__title {
+  font-size: $font-size-lg;
+  color: $color-dark;
+}
+
+.course-card__description {
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+  @include truncate-lines(2);
+}
+
+.course-card__meta {
+  @include flex(row, flex-start, center, $spacing-sm);
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+  margin-top: auto;
+}
+
+.course-card__footer {
+  @include flex(row, space-between, center);
+  padding: $spacing-md $spacing-lg;
+  border-top: 1px solid $color-gray-100;
+}
+
+.course-card__price {
+  font-weight: 700;
+  color: $color-dark;
+  font-size: $font-size-lg;
+}

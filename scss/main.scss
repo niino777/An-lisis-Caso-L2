@@ -1,0 +1,18 @@
+// MAIN.SCSS
+// Punto de entrada único. Sólo importa parciales, no define estilos.
+
+// 1. Abstracts: variables y mixins, no generan CSS por sí solos
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+// 2. Base: reset y tipografía global
+@use 'base/reset';
+@use 'base/typography';
+
+// 3. Layout: estructura de página
+@use 'layout/container';
+
+// 4. Components: bloques BEM reutilizables
+@use 'components/site-header';
+@use 'components/button';
+@use 'components/course-card';

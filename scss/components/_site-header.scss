@@ -1,0 +1,40 @@
+// =============================================
+// COMPONENTS / SITE-HEADER
+// Bloque BEM: .site-header
+// =============================================
+
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.site-header {
+  background-color: $color-white;
+  border-bottom: 1px solid $color-gray-300;
+  padding: $spacing-md $spacing-xl;
+  @include flex(row, space-between, center);
+}
+
+.site-header__logo {
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: $color-primary;
+}
+
+.site-header__nav {
+  @include flex(row, flex-end, center, $spacing-lg);
+}
+
+.site-header__link {
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+  transition: $transition-base;
+
+  &:hover {
+    color: $color-primary;
+  }
+
+  // Modificador: link activo de la navegación actual
+  &--active {
+    color: $color-primary;
+    font-weight: 600;
+  }
+}

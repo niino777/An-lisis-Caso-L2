@@ -1,0 +1,46 @@
+// Bloque BEM: .btn
+
+@use '../abstracts/variables' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-sm $spacing-lg;
+  border-radius: $radius-sm;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  transition: $transition-base;
+
+  // Modificador: estilo visual primario
+  &--primary {
+    background-color: $color-primary;
+    color: $color-white;
+
+    &:hover {
+      background-color: $color-primary-dark;
+    }
+  }
+
+  // Modificador: estilo visual contorno
+  &--outline {
+    background-color: transparent;
+    color: $color-primary;
+    border: 1.5px solid $color-primary;
+
+    &:hover {
+      background-color: rgba($color-primary, 0.08);
+    }
+  }
+
+  // Modificador: tamaño reducido
+  &--small {
+    padding: $spacing-xs $spacing-md;
+    font-size: 0.75rem;
+  }
+
+  // Modificador: ancho completo
+  &--block {
+    width: 100%;
+  }
+}

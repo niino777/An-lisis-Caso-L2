@@ -1,0 +1,26 @@
+// =============================================
+// LAYOUT / CONTAINER
+// Estructura general de página. Nombrado como "l-" (layout)
+// para distinguirlo  de los componentes BEM.
+// =============================================
+
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.l-page {
+  min-height: 100vh;
+  @include flex(column, flex-start, stretch);
+}
+
+.l-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: $spacing-xl $spacing-md;
+}
+
+.l-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: $spacing-lg;
+  margin-top: $spacing-lg;
+}

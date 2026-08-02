@@ -1,0 +1,23 @@
+// =============================================
+// BASE / TYPOGRAPHY
+// =============================================
+
+@use '../abstracts/variables' as *;
+
+h1, h2, h3 {
+  color: $color-dark;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: $font-size-xl;
+}
+
+p {
+  color: $color-gray-500;
+}

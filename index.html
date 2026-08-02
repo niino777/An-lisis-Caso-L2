@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelPerfect Studio · Catálogo de cursos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="l-page">
+
+    <header class="site-header">
+      <span class="site-header__logo">PixelPerfect Studio</span>
+      <nav class="site-header__nav">
+        <a href="#" class="site-header__link site-header__link--active">Cursos</a>
+        <a href="#" class="site-header__link">Rutas</a>
+        <a href="#" class="site-header__link">Nosotros</a>
+        <button class="btn btn--primary btn--small">Ingresar</button>
+      </nav>
+    </header>
+
+    <main class="l-container">
+      <h1>Catálogo de cursos</h1>
+      <p>Aprende diseño web y desarrollo frontend con nosotros.</p>
+
+      <div class="l-grid">
+
+        <!-- Card destacada // course-card--featured -->
+        <article class="course-card course-card--featured">
+          <img class="course-card__image" src="img/course-frontend.svg" alt="Curso de Frontend" />
+          <div class="course-card__body">
+            <span class="course-card__tag">Popular</span>
+            <h2 class="course-card__title">Frontend con BEM y SASS</h2>
+            <p class="course-card__description">
+              Organiza tus estilos con una metodología escalable, pensada para equipos.
+            </p>
+            <div class="course-card__meta">⭐ 4.9 · 120 alumnos</div>
+          </div>
+          <footer class="course-card__footer">
+            <span class="course-card__price">$25.000</span>
+            <button class="btn btn--primary btn--small">Inscribirme</button>
+          </footer>
+        </article>
+
+        <!-- Card estándar, sin modificador de bloque -->
+        <article class="course-card">
+          <img class="course-card__image" src="img/course-js.svg" alt="Curso de JavaScript" />
+          <div class="course-card__body">
+            <span class="course-card__tag course-card__tag--advanced">Avanzado</span>
+            <h2 class="course-card__title">JavaScript Modular</h2>
+            <p class="course-card__description">
+              Módulos ES6, patrones de diseño y buenas prácticas de arquitectura.
+            </p>
+            <div class="course-card__meta">⭐ 4.7 · 88 alumnos</div>
+          </div>
+          <footer class="course-card__footer">
+            <span class="course-card__price">$30.000</span>
+            <button class="btn btn--outline btn--small">Ver más</button>
+          </footer>
+        </article>
+
+        <!-- Card estándar adicional // grilla -->
+        <article class="course-card">
+          <img class="course-card__image" src="img/course-ux.svg" alt="Curso de UX" />
+          <div class="course-card__body">
+            <span class="course-card__tag">Nuevo</span>
+            <h2 class="course-card__title">Fundamentos de UX/UI</h2>
+            <p class="course-card__description">
+              Principios de diseño centrado en el usuario aplicados a producto real.
+            </p>
+            <div class="course-card__meta">⭐ 4.8 · 54 alumnos</div>
+          </div>
+          <footer class="course-card__footer">
+            <span class="course-card__price">$22.000</span>
+            <button class="btn btn--outline btn--small">Ver más</button>
+          </footer>
+        </article>
+
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

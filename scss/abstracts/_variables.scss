@@ -1,0 +1,36 @@
+// Variables globales del sistema de diseño de PixelPerfect Studio
+
+// Colores
+$color-primary: #4f7cff;
+$color-primary-dark: #3a5fd9;
+$color-secondary: #22c55e;
+$color-dark: #1e293b;
+$color-gray-700: #334155;
+$color-gray-500: #64748b;
+$color-gray-300: #cbd5e1;
+$color-gray-100: #f1f5f9;
+$color-white: #ffffff;
+$color-warning: #f59e0b;
+
+// Tipografía
+$font-base: 'Segoe UI', Roboto, Arial, sans-serif;
+$font-size-base: 16px;
+$font-size-sm: 0.875rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+
+// Espaciados (base 4px)
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2.5rem;
+
+// Bordes y sombras
+$radius-sm: 6px;
+$radius-md: 12px;
+$shadow-card: 0 4px 12px rgba(0, 0, 0, 0.08);
+$shadow-card-hover: 0 8px 20px rgba(0, 0, 0, 0.14);
+
+// Transiciones
+$transition-base: all 0.2s ease-in-out;
